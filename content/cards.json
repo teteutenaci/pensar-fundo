@@ -1,0 +1,632 @@
+[
+ {
+  "id": "c01",
+  "c": "est",
+  "t": "O que é seu e o que não é",
+  "i": "Epicteto dividia o mundo em duas listas: o que depende de você (seus juízos, suas escolhas, o que você faz) e o que não depende (o resultado, a opinião dos outros, o corpo, o tempo). A paz começa quando você descobre em qual lista está gastando energia.",
+  "p": "Você mandou uma proposta pra um cliente. Caprichar na proposta é seu. Ele aceitar não é. Quem sofre pelo segundo passa o dia atualizando a caixa de entrada, e o único efeito disso é ansiedade. Quem separa as duas coisas faz a parte inteira, fecha o assunto e vai cuidar de outra. O resultado chega do mesmo jeito. Só que sem ter custado a sua tarde.",
+  "f": "Faça a sua parte inteira. O resto é informação, não é problema seu.",
+  "s": "Epicteto, Manual",
+  "img": "two paths forest fork"
+ },
+ {
+  "id": "c02",
+  "c": "est",
+  "t": "Ensaiar o pior",
+  "i": "Os estoicos tinham o hábito de imaginar de antemão o que podia dar errado. Não era pessimismo. Era tirar o choque: quem já passou pela cena na cabeça perde menos tempo em pânico quando ela chega.",
+  "p": "Amanhã você vai pedir um aumento. Em vez de só imaginar o 'sim', imagine o chefe dizendo 'agora não'. O que você responde? Pergunta o que falta pra ele dizer sim? Marca uma nova conversa? Depois de ensaiar, o 'não' vira uma resposta com próximo passo, e não um soco no estômago. E se vier o 'sim', você ganhou de brinde.",
+  "f": "O golpe que você já ensaiou dói menos.",
+  "s": "Prática estoica, comum em Sêneca",
+  "img": "storm clouds sea horizon"
+ },
+ {
+  "id": "c03",
+  "c": "est",
+  "t": "O obstáculo é o caminho",
+  "i": "Marco Aurélio escreveu, nas Meditações, que aquilo que atrapalha a ação pode se tornar a própria ação. Em vez de lutar contra o que está no meio do caminho, você usa isso como material.",
+  "p": "Seu primeiro vídeo foi mal e ninguém viu. Dá pra tratar como derrota. Ou dá pra tratar como a informação mais barata que você vai ter: o começo estava fraco, o título não prendeu, o horário foi ruim. O 'fracasso' virou um briefing do próximo. A situação é a mesma. Muda o que você faz com ela.",
+  "f": "O que te trava também te mostra por onde passar.",
+  "s": "Marco Aurélio, Meditações",
+  "img": "boulder on mountain trail"
+ },
+ {
+  "id": "c04",
+  "c": "est",
+  "t": "O tempo que você não tem",
+  "i": "Lembrar que a vida acaba, dizia a tradição estoica, não é morbidez. É um filtro. Diante de um prazo final, o que é trivial perde peso sozinho.",
+  "p": "Você passou duas horas brigando com um desconhecido nos comentários. Imagine que, no fim da vida, alguém te mostra esse tempo somado ao de todas as outras brigas parecidas. Você assinaria de novo? Não precisa viver como se fosse morrer amanhã. Basta usar a pergunta como peneira: 'isso entra na conta do que importa?'.",
+  "f": "A finitude não deveria assustar. Deveria organizar.",
+  "s": "Memento mori, tradição estoica",
+  "img": "hourglass sand"
+ },
+ {
+  "id": "c05",
+  "c": "sol",
+  "t": "Solidão e solitude não são a mesma coisa",
+  "i": "O teólogo Paul Tillich separava as duas: solidão é a dor de estar só, solitude é a riqueza de estar só. O que muda não é o número de pessoas na sala. É a relação que você tem com o seu próprio silêncio.",
+  "p": "Dois sábados à noite, duas pessoas sozinhas em casa. Uma fica olhando o celular esperando alguém chamar; cada minuto sem mensagem vira prova de que não é querida. A outra lê, cozinha, ouve um disco, e nem lembra de quem não ligou. A casa é a mesma. A primeira está ausente da própria companhia.",
+  "f": "Não é quantas pessoas estão na sala. É com quem você está.",
+  "s": "Paul Tillich",
+  "img": "person alone lake sunrise"
+ },
+ {
+  "id": "c06",
+  "c": "sol",
+  "t": "Aprender a ficar só",
+  "i": "O psicanalista D. W. Winnicott propôs que a capacidade de ficar sozinho se forma na infância, e de um jeito paradoxal: nasce de ficar sozinho na presença de alguém. A criança brinca absorta porque sabe que tem um adulto por perto.",
+  "p": "Uma criança brincando no chão enquanto a mãe lê no sofá aprende algo sem palavras: dá pra estar absorvido sem estar abandonado. Quem não teve muito disso costuma virar adulto que só sossega com barulho, com TV de fundo, podcast, rede social. Não é fraqueza. É uma habilidade que não foi treinada, e que dá pra treinar depois, em doses pequenas.",
+  "f": "Se você só sossega com barulho, vale perguntar do que o silêncio te lembra.",
+  "s": "D. W. Winnicott, A capacidade de ficar só",
+  "img": "child drawing alone at table"
+ },
+ {
+  "id": "c07",
+  "c": "sol",
+  "t": "O tédio faz trabalho",
+  "i": "Quando a mente não tem estímulo pronto, ela começa a vagar e a ligar coisas que estavam separadas. Muita ideia boa nasce nesse intervalo sem tela.",
+  "p": "Por que as melhores ideias aparecem no banho, na caminhada, no ônibus olhando pela janela? Porque são os raros momentos em que ninguém está te entregando conteúdo. Se você preenche todo vazio com vídeo curto, a mente nunca chega a esse estado. Teste: caminhe vinte minutos sem fone e leve algo pra anotar.",
+  "f": "Quem nunca fica entediado dificilmente ouve o que tem a dizer.",
+  "s": "",
+  "img": "rain window quiet room"
+ },
+ {
+  "id": "c08",
+  "c": "psi",
+  "t": "A sombra",
+  "i": "Jung chamava de sombra tudo aquilo que você rejeitou em si mesmo e empurrou pro escuro porque não combinava com a imagem que queria ter. Ela não some. Ela aparece nos outros.",
+  "p": "Tem alguém que você acha insuportável de tão arrogante. Pergunta rápida: em algum momento você aprendeu que aparecer era perigoso e escondeu o seu próprio brilho? Às vezes a irritação com o 'exibido' é inveja de quem se permite o que você proibiu em você. A reação forte é a pista. A outra pessoa é só o espelho.",
+  "f": "O que você não suporta nos outros pode ser o que você ainda não perdoou em si.",
+  "s": "Carl Jung",
+  "img": "shadow on wall silhouette"
+ },
+ {
+  "id": "c09",
+  "c": "psi",
+  "t": "Projeção",
+  "i": "Projetar é colocar no outro algo que é seu, sem perceber. Você não sente o desconforto como seu. Sente como uma característica da outra pessoa.",
+  "p": "Ele tem certeza de que o chefe não gosta dele. O chefe nunca disse nada, só respondeu seco duas vezes. Mas o cara já vinha se cobrando, achando que o trabalho não estava bom. Quem não está satisfeito com o trabalho dele é ele mesmo. Antes de concluir o que o outro pensa, vale perguntar: 'isso é um fato ou é o que eu penso de mim?'.",
+  "f": "Antes de decidir o que o outro sente, confira o que é seu.",
+  "s": "",
+  "img": "cinema projector beam"
+ },
+ {
+  "id": "c10",
+  "c": "psi",
+  "t": "A máscara",
+  "i": "Jung usava a palavra persona para o papel social que você veste pra ser aceito: o profissional, o filho bom, o amigo engraçado. Ter máscara é normal. O problema é esquecer que ela é uma máscara.",
+  "p": "O funcionário que sorri pra tudo, nunca reclama e é 'sempre tranquilo'. Em casa, explode por uma coisa boba. A persona de tranquilão exige que a raiva vá pra algum lugar, e ela não vai pro trabalho. A saída não é arrancar a máscara. É ter um espaço onde você possa ser o que a máscara não deixa.",
+  "f": "Todo mundo usa máscara. O perigo é quando ela gruda no rosto.",
+  "s": "Carl Jung",
+  "img": "venetian mask"
+ },
+ {
+  "id": "c11",
+  "c": "psi",
+  "t": "Dissonância cognitiva",
+  "i": "Quando o que você faz contradiz o que você acredita, a mente sente desconforto. Em vez de mudar o comportamento, ela costuma mudar a crença. Leon Festinger descreveu esse mecanismo nos anos 1950.",
+  "p": "Você sabe que dormir três horas por noite te deixa pior, mas tem uma pilha de trabalho. Em vez de admitir 'tô me prejudicando', a mente produz: 'eu rendo bem assim, gente de sucesso dorme pouco'. O desconforto some rápido. E é justamente esse alívio fácil que merece desconfiança.",
+  "f": "Se uma crença chegou na hora exata de te poupar de algo, confira.",
+  "s": "Leon Festinger",
+  "img": "signpost two arrows opposite directions"
+ },
+ {
+  "id": "c12",
+  "c": "tra",
+  "t": "O que te protegeu virou o que te pesa",
+  "i": "Na infância, a mente se adapta ao ambiente que tem. Essas adaptações funcionam muito bem naquela casa. O problema aparece quando o adulto continua usando a mesma estratégia em lugares onde ela já não é necessária.",
+  "p": "Quem cresceu numa casa onde o humor dos adultos era imprevisível aprendeu a ler o clima de qualquer cômodo em segundos. Era sobrevivência. Hoje essa pessoa entra numa reunião, já varre todo mundo, já antecipa o tom, e termina o dia exausta sem saber por quê. A habilidade é real. Só ficou ligada o tempo todo.",
+  "f": "A estratégia que um dia te protegeu pode ser a que hoje te cansa.",
+  "s": "",
+  "img": "medieval armor"
+ },
+ {
+  "id": "c13",
+  "c": "tra",
+  "t": "Quando a reação é maior que o fato",
+  "i": "Um gatilho é uma situação presente que o corpo lê com a memória de uma situação passada. A reação vem rápida, antes do pensamento, e costuma ser desproporcional ao que está acontecendo agora.",
+  "p": "Um colega levanta um pouco a voz numa discussão normal. Você sente o estômago gelar, para de falar e só quer sumir. Racionalmente, não há perigo. O corpo reagiu a uma voz alta que, em outro tempo, anunciava coisa ruim. Um bom primeiro passo é perguntar: 'isso é do agora ou é antigo?'. Se pesar demais pra lidar sozinho, um psicólogo ajuda a desfazer o nó com segurança.",
+  "f": "Quando a reação é maior que o fato, o excesso costuma vir de antes.",
+  "s": "",
+  "img": "lightning storm night"
+ },
+ {
+  "id": "c14",
+  "c": "tra",
+  "t": "A culpa que não era sua",
+  "i": "O psicanalista Ronald Fairbairn observou que a criança prefere se achar errada a admitir que quem cuida dela é falho. Se o problema sou eu, eu posso consertar. Se o problema é o adulto, não tenho o que fazer.",
+  "p": "Adultos que pedem desculpa até quando o outro errou muitas vezes aprenderam cedo que assumir a culpa mantém a paz em casa. Hoje aparece como 'me desculpa' automático, dificuldade de dizer não, a sensação de que toda briga começou nele ou nela. A lógica que protegia a criança prende o adulto num lugar de réu permanente.",
+  "f": "Se você sempre acha que a culpa é sua, vale perguntar quem te ensinou isso.",
+  "s": "Ronald Fairbairn",
+  "img": "heavy backpack mountain hiker"
+ },
+ {
+  "id": "c15",
+  "c": "mod",
+  "t": "O martelo",
+  "i": "Quem só tem um martelo vê prego em tudo. Isso não é sobre ferramenta, é sobre o jeito que você aprendeu a resolver problema.",
+  "p": "Quem cresceu numa casa onde todo conflito virava grito aprende que grito é a ferramenta. Aos 30, o chefe discorda dele numa reunião e ele já entra na defensiva, porque pra ele discordar é brigar. Outro, que aprendeu que calar evita problema, engole tudo na mesma situação. São dois martelos diferentes pro mesmo problema, e nenhum dos dois pergunta o que a situação realmente pede.",
+  "f": "Antes de agir, pergunte: isso é um prego ou eu só tenho um martelo?",
+  "s": "Lei do instrumento, popularizada por Abraham Maslow",
+  "img": "hammer nails workbench"
+ },
+ {
+  "id": "c16",
+  "c": "mod",
+  "t": "O mapa não é o território",
+  "i": "A frase é de Alfred Korzybski. Tudo o que você sabe sobre uma pessoa, um mercado ou uma situação é um mapa: uma versão simplificada. O território real sempre tem mais coisa.",
+  "p": "Você tem um mapa do seu irmão: 'ele é rancoroso'. Foi desenhado numa briga de 2019. De lá pra cá, ele mudou de cidade, de trabalho, teve filho. Você continua tratando o mapa antigo, e ele se irrita sem entender por quê. Pergunta honesta: quando foi a última vez que eu olhei o território em vez de confiar no desenho?",
+  "f": "Atualize o mapa antes de brigar com o território.",
+  "s": "Alfred Korzybski",
+  "img": "old map compass"
+ },
+ {
+  "id": "c17",
+  "c": "mod",
+  "t": "A cerca de Chesterton",
+  "i": "O escritor G. K. Chesterton propôs: se você encontra uma cerca no meio da estrada e não vê utilidade nela, não derrube. Primeiro descubra por que alguém a colocou. Só quem entende o motivo tem o direito de removê-la.",
+  "p": "Na empresa tem uma regra que parece burocracia boba: 'toda proposta passa por duas pessoas antes de sair'. Você quer cortar. Antes, pergunta quem criou e por quê. Descobre que três anos atrás um erro de preço custou um cliente grande. A cerca era uma cicatriz. Pode até sair, mas aí você troca por algo que cumpra o mesmo papel.",
+  "f": "Entenda o porquê antes de derrubar o que está de pé.",
+  "s": "G. K. Chesterton",
+  "img": "old wooden fence field"
+ },
+ {
+  "id": "c18",
+  "c": "mod",
+  "t": "E depois?",
+  "i": "Pensar em segunda ordem é perguntar 'e depois?' pelo menos duas vezes. A maioria das decisões ruins é boa na primeira consequência e péssima na segunda.",
+  "p": "Seu filho chora no mercado e você compra o doce pra ele parar. Primeira consequência: silêncio imediato. Segunda: ele aprendeu que choro funciona. Terceira: semana que vem, o choro é mais alto. Quem decide só pela primeira consequência vive apagando o incêndio que ele mesmo acendeu.",
+  "f": "Pare na primeira consequência e você paga a segunda com juros.",
+  "s": "",
+  "img": "domino effect falling"
+ },
+ {
+  "id": "c19",
+  "c": "vie",
+  "t": "Torcida, não opinião",
+  "i": "O viés de confirmação faz você notar o que confirma o que já pensa e deixar passar o resto. Não é desonestidade. É o jeito padrão da mente economizar esforço.",
+  "p": "Você decidiu que seu sócio é desleixado. A partir daí, cada atraso dele vira prova, e cada entrega no prazo passa batida. Em três meses você tem um arquivo mental cheio de 'provas' que você mesmo selecionou. Um teste: pergunte 'o que eu veria se estivesse errado?' e procure isso de propósito por uma semana.",
+  "f": "Se nada pode mudar a sua opinião, ela deixou de ser opinião e virou torcida.",
+  "s": "",
+  "img": "stadium crowd fans"
+ },
+ {
+  "id": "c20",
+  "c": "vie",
+  "t": "O que já foi não conta",
+  "i": "Custo afundado é o que você já gastou e não volta: tempo, dinheiro, esforço. Ele não deveria pesar na decisão do que fazer agora, mas pesa quase sempre.",
+  "p": "Você está há dois anos numa faculdade que odeia e pensa: 'já fui até aqui, vou terminar'. Só que os dois anos passaram de qualquer forma, desistindo ou não. A decisão real é outra: nos próximos anos, vale mais continuar ou mudar? Às vezes continuar é a resposta. Mas por motivo do futuro, não por culpa do passado.",
+  "f": "O que você já perdeu não é motivo pra perder mais.",
+  "s": "",
+  "img": "rusty anchor abandoned"
+ },
+ {
+  "id": "c21",
+  "c": "vie",
+  "t": "O primeiro número",
+  "i": "A primeira informação numérica que você recebe vira âncora: ela puxa todas as estimativas seguintes. Amos Tversky e Daniel Kahneman mostraram isso nos anos 1970, até com um número tirado numa roleta.",
+  "p": "Na loja: 'de R$ 499 por R$ 299'. O 499 existe pra fazer o 299 parecer pechincha, mesmo que o produto valha 200. Na negociação é igual: quem diz o primeiro valor puxa a conversa pra perto dele. Antes de entrar numa negociação, defina o seu número, com base em pesquisa. Assim a âncora é sua.",
+  "f": "O primeiro número que você ouve decide mais do que parece.",
+  "s": "Tversky e Kahneman",
+  "img": "price tag sale store"
+ },
+ {
+  "id": "c22",
+  "c": "vie",
+  "t": "Ninguém está olhando tanto assim",
+  "i": "O efeito holofote é a tendência de achar que os outros notam muito mais a nossa aparência e os nossos erros do que realmente notam. Thomas Gilovich e colegas testaram isso com estudantes.",
+  "p": "Você gaguejou na apresentação e passou a noite revivendo. Na semana seguinte, ninguém lembra. Cada pessoa está dentro da própria cabeça, preocupada com como ela foi vista. Você é protagonista da sua vida e figurante na dos outros. Isso é libertador: o julgamento que você teme costuma ser bem menor do que o que você aplica em si.",
+  "f": "Você é o protagonista da sua vida e figurante na cabeça dos outros.",
+  "s": "Thomas Gilovich",
+  "img": "empty stage spotlight"
+ },
+ {
+  "id": "c23",
+  "c": "rel",
+  "t": "Ela demorou pra responder",
+  "i": "A teoria do apego, de John Bowlby e Mary Ainsworth, descreve padrões que aprendemos cedo sobre o quanto os outros estão disponíveis. Não são rótulos de doença. São hábitos de leitura que aparecem sob estresse, principalmente nas relações próximas.",
+  "p": "Ela demora seis horas pra responder. Alguém com um padrão mais ansioso lê como rejeição e manda cinco mensagens. Alguém com um padrão mais evitativo sente alívio e se afasta mais. A mesma demora, duas leituras opostas. E o que isso tem a ver com ela? Pouco. Tem muito mais a ver com a experiência de cada um de ser ou não acolhido.",
+  "f": "A mesma demora vira abandono ou alívio. A leitura diz mais de você do que dela.",
+  "s": "John Bowlby e Mary Ainsworth",
+  "img": "phone on table waiting window night"
+ },
+ {
+  "id": "c24",
+  "c": "rel",
+  "t": "O pedido que você não fez",
+  "i": "Muito ressentimento é um pedido que nunca foi dito em voz alta. Você esperou que a outra pessoa adivinhasse, ela não adivinhou, e você passou a cobrar de forma indireta.",
+  "p": "Você lava a louça todo dia esperando que ele perceba e ajude. Ele não percebe. Você começa a suspirar, bater panela, ficar seca. Dias depois explode por algo pequeno, e a briga parece desproporcional. A conta era antiga. Dizer 'preciso que você lave a louça às terças' é menos romântico que ser adivinhado, mas funciona.",
+  "f": "Todo ressentimento esconde um pedido que ainda não foi feito.",
+  "s": "",
+  "img": "dishes in kitchen sink"
+ },
+ {
+  "id": "c25",
+  "c": "rel",
+  "t": "Limite é o que você faz",
+  "i": "Um limite não é uma regra que você impõe ao outro. É o que você decide fazer quando algo te cruza. A diferença é que ele depende só de você.",
+  "p": "'Para de gritar comigo' é um pedido: depende do outro atender. 'Se você gritar, eu saio da sala e a gente volta a falar quando estiver calmo' é um limite: depende só de você cumprir. O primeiro te deixa refém do humor alheio. O segundo é a dicotomia do controle dos estoicos na prática: você cuida do que é seu.",
+  "f": "Peça o que quiser. Mas só chame de limite o que você consegue cumprir sozinho.",
+  "s": "",
+  "img": "closed wooden gate"
+ },
+ {
+  "id": "c26",
+  "c": "exi",
+  "t": "O 'pra quê' que aguenta o 'como'",
+  "i": "O psiquiatra Viktor Frankl, sobrevivente dos campos nazistas, citava Nietzsche: quem tem um porquê suporta quase qualquer como. E defendia que, quando a situação não pode ser mudada, a atitude diante dela ainda pode.",
+  "p": "Duas pessoas perdem o emprego no mesmo dia. Uma passa meses repetindo 'por que isso foi acontecer comigo?'. A outra pergunta 'o que eu faço com isso?' e começa a transformar a pausa forçada em reposicionamento. Nenhuma das duas escolheu a perda. As duas escolheram a pergunta, e a pergunta decidiu a direção do ano seguinte.",
+  "f": "Troque 'por que comigo?' por 'o que eu faço com isso?'.",
+  "s": "Viktor Frankl, Em busca de sentido",
+  "img": "lighthouse storm waves"
+ },
+ {
+  "id": "c27",
+  "c": "exi",
+  "t": "Você é o que repete",
+  "i": "Sartre dizia que, para o ser humano, a existência vem antes da essência: você não nasce com um propósito pronto, você se define pelas escolhas que faz. Isso dá liberdade e tira a desculpa.",
+  "p": "'Eu sou assim mesmo' é a frase favorita de quem quer continuar do mesmo jeito. Repare: 'sou impaciente', 'sou desorganizado', 'sou fechado'. Quase sempre esses 'sou' podiam virar 'faço': faço impaciência, faço bagunça, me fecho. O verbo fazer devolve o poder. Se é um jeito de agir, dá pra agir diferente.",
+  "f": "'Eu sou assim' quase sempre quer dizer 'eu faço assim'.",
+  "s": "Jean-Paul Sartre",
+  "img": "footsteps in sand path"
+ },
+ {
+  "id": "c28",
+  "c": "exi",
+  "t": "A pedra de Sísifo",
+  "i": "Camus usou o mito de Sísifo, condenado a empurrar uma pedra morro acima pra sempre, como metáfora da vida repetitiva. A conclusão dele foi inesperada: é possível imaginar Sísifo feliz.",
+  "p": "Sua semana tem uma pedra: acordar, trabalhar, pagar conta, repetir. Camus não manda você negar o peso. Ele propõe olhar a pedra de frente e escolher como empurrá-la: com atenção, com um capricho que só você nota, com um motivo que você mesmo deu pra aquilo. A rotina continua. O que muda é quem a empurra.",
+  "f": "A pedra continua a mesma. Quem empurra é que pode mudar.",
+  "s": "Albert Camus, O mito de Sísifo",
+  "img": "stone stairs hill climb"
+ },
+ {
+  "id": "c29",
+  "c": "emo",
+  "t": "Dar nome à emoção",
+  "i": "Estudos de neuroimagem, como os de Matthew Lieberman, sugerem que colocar a emoção em palavras reduz a intensidade dela. Quanto mais específico o nome, melhor.",
+  "p": "'Tô mal' não diz nada, então a mente preenche o espaço com tudo. 'Tô com vergonha porque errei na frente deles' é uma informação. Vergonha pede uma conversa. Cansaço pede cama. Medo pede um plano. Quando você troca o genérico pelo exato, a emoção deixa de ser neblina e vira um problema com formato, que dá pra resolver.",
+  "f": "Emoção que tem nome ocupa menos espaço.",
+  "s": "",
+  "img": "notebook writing pen"
+ },
+ {
+  "id": "c30",
+  "c": "emo",
+  "t": "A raiva é mensageira",
+  "i": "A raiva costuma aparecer quando algo que você valoriza foi violado: um limite, uma justiça, uma expectativa. Ela avisa que alguma coisa importa. O que ela não faz é indicar o que você deve fazer.",
+  "p": "Você fica furioso porque um colega sempre chega atrasado nas reuniões. Embaixo da raiva tem um valor: respeito pelo seu tempo. Descarregar no colega resolve o momento e estraga a relação. Escutar a mensagem permite uma frase calma: 'Meu tempo é curto, preciso que a reunião comece na hora.' É a mesma raiva, só que agora trabalhando a seu favor.",
+  "f": "Antes de ir atrás de quem te irritou, pergunte o que a sua raiva está protegendo.",
+  "s": "",
+  "img": "fire flames dark"
+ },
+ {
+  "id": "c31",
+  "c": "emo",
+  "t": "O 'e se?' sem resposta",
+  "i": "Boa parte da ansiedade é a mente ensaiando futuros sem ter informação. Ela gera cenários, o corpo reage como se fossem reais, e você sofre por coisas que ainda não aconteceram e talvez nunca aconteçam.",
+  "p": "Você ensaiou vinte vezes a conversa difícil com seu pai. Em nenhuma ele reage igual. O corpo, porém, já gastou adrenalina vinte vezes. Um jeito de quebrar o ciclo é trocar o 'e se?' por um passo pequeno e concreto: mandar a mensagem, marcar o café. Ação diminui ansiedade melhor do que mais um cenário. Se ela é constante e atrapalha a vida, procure ajuda profissional.",
+  "f": "A ansiedade pergunta 'e se?'. Responda com um próximo passo, não com mais cenários.",
+  "s": "",
+  "img": "foggy road trees"
+ },
+ {
+  "id": "c32",
+  "c": "emo",
+  "t": "Já comeu? Já dormiu?",
+  "i": "Em programas de recuperação existe a sigla HALT, em inglês: fome, raiva, solidão e cansaço. Antes de tomar uma decisão emocional, cheque se um desses quatro está dirigindo.",
+  "p": "Meia-noite, depois de um dia sem comer direito, você acha que seu relacionamento acabou. Na manhã seguinte, com café e cama, a mesma discussão cabe em dez minutos de conversa. A vida não mudou durante a noite. Mudou o estado do corpo que estava interpretando a vida. Antes de decidir algo grande, cuide do básico.",
+  "f": "Antes de concluir que a vida está ruim, veja se você comeu e dormiu.",
+  "s": "",
+  "img": "breakfast table morning"
+ },
+ {
+  "id": "c33",
+  "c": "emo",
+  "t": "Decisão de noite mal dormida",
+  "i": "Dormir mal deixa a mente mais reativa a emoções negativas e mais impulsiva. Não é frescura: um cérebro cansado regula pior o que sente.",
+  "p": "Depois de três noites dormindo pouco, tudo pesa mais. A mensagem seca do chefe vira prova de que vão te demitir. O 'vou largar tudo' parece uma ideia genial. Uma regra simples ajuda: decisões grandes, como largar um emprego ou terminar algo importante, esperam pelo menos uma boa noite de sono. Se ainda fizerem sentido depois, provavelmente são suas.",
+  "f": "Nunca decida a vida inteira com o sono atrasado.",
+  "s": "",
+  "img": "bedroom night insomnia clock"
+ },
+ {
+  "id": "c34",
+  "c": "emo",
+  "t": "O corpo avisa primeiro",
+  "i": "Antes de a cabeça admitir o que sente, o corpo costuma dar sinais: aperto no peito, nó no estômago, ombros subindo. Perceber esses sinais é uma habilidade que se treina.",
+  "p": "Você diz 'tá tudo bem' numa reunião, mas o ombro está colado na orelha e a mandíbula travada. A cabeça disse uma coisa, o corpo contou outra. Experimente um minuto de varredura, dos pés à cabeça: onde tem tensão? Só notar já começa a soltar. E às vezes você descobre que está com raiva ou medo antes de conseguir explicar.",
+  "f": "Pergunte ao corpo primeiro. Ele costuma responder antes da cabeça.",
+  "s": "",
+  "img": "yoga sunrise silhouette"
+ },
+ {
+  "id": "c35",
+  "c": "hab",
+  "t": "Motivação mente",
+  "i": "A motivação sobe e desce com humor, sono e clima. Quem depende dela vive de altos e baixos. Sistemas simples continuam funcionando nos dias em que a vontade não aparece.",
+  "p": "Treinar 'quando bater vontade' costuma durar poucas semanas. Treinar 'segunda, quarta e sexta, às 7h, tênis na porta, mínimo de dez minutos' funciona até no dia ruim. A regra do mínimo é a parte esperta: no pior dia você faz dez minutos e mantém a identidade de quem treina. Na maioria dos dias, começar já resolve.",
+  "f": "Não dependa do humor pra fazer o que importa.",
+  "s": "",
+  "img": "running shoes by door"
+ },
+ {
+  "id": "c36",
+  "c": "hab",
+  "t": "Quem você vira quando repete",
+  "i": "James Clear, em Hábitos Atômicos, defende que o hábito mais forte nasce de identidade, não de meta. A pergunta não é 'o que eu quero conseguir', e sim 'que tipo de pessoa faz isso'.",
+  "p": "'Quero parar de fumar' é uma meta e ainda te deixa no papel de fumante tentando. 'Eu não fumo' é uma identidade. Cada vez que você recusa, reforça isso. Cada página lida reforça 'sou leitor'. Cada treino reforça 'sou quem cuida do corpo'. As ações pequenas acumulam provas sobre quem você é, e o comportamento acompanha.",
+  "f": "Você vira o que repete. Então repita de propósito.",
+  "s": "James Clear, Hábitos Atômicos",
+  "img": "mirror reflection"
+ },
+ {
+  "id": "c37",
+  "c": "hab",
+  "t": "Atrito",
+  "i": "Força de vontade é limitada. O ambiente, não. Facilite o que você quer fazer e dificulte o que você quer evitar, e você gasta menos vontade pra ficar do lado certo.",
+  "p": "Se quer estudar, deixe o celular em outro cômodo: o esforço de levantar e pegar já filtra a maioria dos impulsos. Se quer comer melhor, deixe a fruta na bancada e o biscoito no armário alto. Ninguém fica mais disciplinado com isso. O que muda é que a escolha errada passa a exigir um pouco mais de trabalho que a certa.",
+  "f": "Torne o certo fácil e o errado trabalhoso.",
+  "s": "",
+  "img": "books on shelf reading desk"
+ },
+ {
+  "id": "n01",
+  "c": "est",
+  "t": "O que te perturba é o juízo",
+  "i": "Epicteto escreveu que o que perturba as pessoas não são as coisas, e sim os juízos que fazem sobre elas. O fato acontece. O sofrimento vem da história que você conta em cima dele.",
+  "p": "Alguém fecha o seu carro no trânsito. Fato: um carro entrou na sua frente. Juízo: 'esse idiota fez de propósito, me desrespeitou'. É o juízo que ferve o sangue por vinte minutos, não a manobra. Experimente separar as duas frases: 'um carro entrou na minha frente' e depois 'eu acho que foi de propósito'. Na maioria das vezes, a segunda é uma suposição, e ela perde a força quando você a chama pelo nome.",
+  "f": "O fato dura um segundo. O juízo pode durar o dia inteiro.",
+  "s": "Epicteto, Manual, §5",
+  "img": "traffic cars city road"
+ },
+ {
+  "id": "n02",
+  "c": "est",
+  "t": "Não é que a vida seja curta",
+  "i": "Sêneca abre o ensaio Sobre a brevidade da vida dizendo que não recebemos pouco tempo: desperdiçamos muito dele. A vida é longa o bastante, se for bem aplicada.",
+  "p": "Some uma semana comum: quanto foi rolagem de tela sem querer, discussão sem sentido, reunião que podia ser mensagem, ansiedade por coisa que nem aconteceu? Sêneca fala de gente que guarda o dinheiro com unhas e dentes, mas entrega o tempo a qualquer um que peça. O exercício é simples: antes de dizer sim a algo, pergunte se você doaria uma hora da sua vida a isso.",
+  "f": "Você é cuidadoso com dinheiro. Seja também com as horas.",
+  "s": "Sêneca, Sobre a brevidade da vida",
+  "img": "old wall clock library"
+ },
+ {
+  "id": "n03",
+  "c": "exi",
+  "t": "Amor fati",
+  "i": "Nietzsche propôs o amor fati, o amor ao destino: não só aguentar o que acontece, mas querer que tenha acontecido do jeito que aconteceu, inclusive as partes dolorosas. É a ideia mais difícil da lista.",
+  "p": "Não é fingir que a perda foi boa. É recusar a vida do 'e se'. O término que doeu fez você chegar onde está hoje, com as pessoas que conheceu depois dele. Quem passa anos remoendo 'se aquilo não tivesse acontecido' mora numa vida que não existe. Amor fati é a decisão de usar a vida real como matéria-prima, em vez de brigar com a versão imaginária.",
+  "f": "Não basta suportar o que foi. O desafio é conseguir dizer: foi assim, e daqui eu continuo.",
+  "s": "Friedrich Nietzsche, A Gaia Ciência",
+  "img": "sunrise over mountain ridge"
+ },
+ {
+  "id": "n04",
+  "c": "sol",
+  "t": "Quieto num quarto",
+  "i": "Blaise Pascal escreveu que toda a infelicidade dos homens vem de uma só coisa: não saber ficar quieto num quarto. A frase tem mais de trezentos anos e continua incômoda.",
+  "p": "Tente: sente sozinho, sem celular, quinze minutos. Nos primeiros cinco, a mente pede estímulo: 'vou só ver uma mensagem'. É o mesmo impulso que abre o app sem você decidir. Pascal dizia que corremos atrás de distração justamente para não encarar a própria companhia. O quarto vazio mostra o que você vinha evitando.",
+  "f": "Se o silêncio te incomoda, ele tem alguma coisa a dizer.",
+  "s": "Blaise Pascal, Pensamentos",
+  "img": "empty room chair window light"
+ },
+ {
+  "id": "n05",
+  "c": "psi",
+  "t": "A raposa e as uvas",
+  "i": "Racionalização é inventar uma boa razão, depois do fato, para o que fizemos ou para o que não conseguimos. O termo vem da psicanálise, mas a fábula da raposa e das uvas já descrevia o truque.",
+  "p": "Ele queria muito a vaga na empresa e não passou. Duas semanas depois já diz: 'ainda bem, o salário era baixo e o chefe parecia chato'. Pode até ser verdade. Mas repare no timing: a crítica só apareceu depois do 'não'. A pergunta útil não é 'isso é mentira?', e sim 'eu pensava assim antes do resultado?'.",
+  "f": "Quando a crítica chega depois da derrota, pergunte se é análise ou consolo.",
+  "s": "Fábula de Esopo; conceito de racionalização na psicanálise",
+  "img": "grapes on vine vineyard"
+ },
+ {
+  "id": "n06",
+  "c": "psi",
+  "t": "Deslocamento",
+  "i": "Deslocamento é descarregar a emoção em um alvo mais seguro do que o verdadeiro. A raiva é do chefe, mas quem recebe é quem está por perto. É um dos mecanismos de defesa descritos por Anna Freud.",
+  "p": "O dia foi de humilhação no trabalho e ele não respondeu nada. Chega em casa, vê uma toalha no chão, e a briga com a parceira explode por causa disso. A toalha nunca foi o assunto. Quando uma reação parecer grande demais para o motivo, vale perguntar: 'quem eu realmente queria ter respondido hoje?'.",
+  "f": "Se a briga é grande e o motivo é pequeno, o motivo verdadeiro está em outro lugar.",
+  "s": "Anna Freud, O ego e os mecanismos de defesa",
+  "img": "empty dinner table two chairs"
+ },
+ {
+  "id": "n07",
+  "c": "tra",
+  "t": "A armadura do perfeito",
+  "i": "Para muita gente, o perfeccionismo nasceu como proteção: se eu não erro, ninguém me critica, ninguém me rejeita. Funcionou quando era criança. Na vida adulta, cobra caro.",
+  "p": "Ela revisa o mesmo e-mail seis vezes, adia o projeto porque 'ainda não está bom' e quase nunca entrega. A régua alta é uma armadura contra a crítica, mas também impede a pessoa de aparecer. Um teste útil: entregar uma versão 80% pronta a alguém de confiança e observar o que acontece de verdade, em vez do que ela imagina.",
+  "f": "O perfeccionismo promete segurança e entrega paralisia.",
+  "s": "",
+  "img": "kintsugi gold repaired bowl"
+ },
+ {
+  "id": "n08",
+  "c": "tra",
+  "t": "A criança que virou adulta cedo",
+  "i": "Parentificação é quando a criança passa a cuidar dos adultos, na prática ou emocionalmente: mediar brigas, consolar os pais, tomar conta dos irmãos. O conceito aparece no trabalho de Ivan Boszormenyi-Nagy.",
+  "p": "A filha mais velha que virou a 'adulta da casa' aos dez anos costuma ser, aos trinta, a pessoa que resolve tudo pro grupo, que não sabe pedir ajuda e que sente culpa quando descansa. Todo mundo elogia a maturidade dela. Ninguém pergunta quando foi que ela pôde ser cuidada. Reconhecer o padrão é o primeiro passo para dividir o peso.",
+  "f": "Quem aprendeu a cuidar de todos cedo demais pode ter esquecido de aprender a ser cuidado.",
+  "s": "Ivan Boszormenyi-Nagy",
+  "img": "child wearing oversized shoes"
+ },
+ {
+  "id": "n09",
+  "c": "mod",
+  "t": "Navalha de Occam",
+  "i": "Entre explicações que dão conta dos fatos, comece pela mais simples. É a navalha de Occam, atribuída ao frade Guilherme de Occam, do século XIV. Ela não diz que a simples é sempre a certa, só que merece ser testada primeiro.",
+  "p": "O celular não carrega. Hipótese complicada: a placa queimou. Hipótese simples: o cabo está frouxo ou a tomada está desligada. Testar a simples custa dez segundos. Em relacionamento e trabalho é igual: 'ele não respondeu porque me odeia' é uma história cheia de suposições. 'Ele está ocupado' tem menos suposições.",
+  "f": "Teste a explicação simples antes de montar a teoria complicada.",
+  "s": "Guilherme de Occam",
+  "img": "tangled cable plug socket"
+ },
+ {
+  "id": "n10",
+  "c": "mod",
+  "t": "Pareto: o pouco que move o muito",
+  "i": "O economista Vilfredo Pareto notou que cerca de 80% da terra na Itália pertencia a 20% da população. Depois, Joseph Juran generalizou a ideia: uma minoria das causas costuma gerar a maioria dos efeitos.",
+  "p": "Em muitos negócios, uma pequena parte dos clientes responde pela maior parte da receita. Nos estudos, poucos tópicos caem na maioria das provas. A regra 80/20 é aproximação, não lei exata. O uso prático é perguntar: quais 20% das minhas tarefas geram a maior parte do resultado? E o que acontece se eu cuidar primeiro delas?",
+  "f": "Nem tudo pesa igual. Descubra o que pesa.",
+  "s": "Vilfredo Pareto; Joseph Juran",
+  "img": "arrow bullseye target"
+ },
+ {
+  "id": "n11",
+  "c": "mod",
+  "t": "Inverta",
+  "i": "Charlie Munger repetia uma frase atribuída ao matemático Jacobi: inverta, sempre inverta. Quando um problema trava, vire a pergunta do avesso.",
+  "p": "Em vez de 'como ter um bom relacionamento?', pergunte 'o que destruiria um relacionamento com certeza?': mentir, desprezar, nunca ouvir. Agora é só evitar essa lista. Em vez de 'como ficar rico?', 'o que me faria quebrar?'. Evitar o erro grande costuma ser mais fácil e mais confiável do que buscar brilho.",
+  "f": "Descubra o que arruína e comece evitando isso.",
+  "s": "Charlie Munger; Carl Jacobi",
+  "img": "upside down reflection lake"
+ },
+ {
+  "id": "n12",
+  "c": "mod",
+  "t": "Círculo de competência",
+  "i": "Warren Buffett popularizou o círculo de competência: há coisas que você entende de verdade e coisas que só acha que entende. O tamanho do círculo importa menos do que saber onde ele termina.",
+  "p": "Um amigo dá uma dica quente de investimento num setor que ele nunca estudou. Você sabe fazer marketing e decide opinar sobre engenharia civil como se soubesse. O risco não é ignorar algo, é a confiança sem base. Antes de decidir, pergunte: 'eu consigo explicar isso sem decorar frase pronta?'. Se não, ou estude ou peça a quem sabe.",
+  "f": "Sabedoria é saber onde acaba o que você sabe.",
+  "s": "Warren Buffett",
+  "img": "circle drawn in chalk on ground"
+ },
+ {
+  "id": "n13",
+  "c": "vie",
+  "t": "O avião que voltou",
+  "i": "Na Segunda Guerra, os militares queriam reforçar os aviões nos pontos mais cheios de buraco de bala nos que voltavam. O estatístico Abraham Wald viu o erro: os aviões atingidos nos outros lugares nem voltaram. Isso é o viés de sobrevivência.",
+  "p": "Você lê histórias de empresários que largaram a faculdade e ficaram bilionários e conclui que largar é bom. Só que você não ouve os milhares que largaram e quebraram. Eles não dão palestra. Sempre que o exemplo vem de quem 'deu certo', pergunte: onde estão os que fizeram a mesma coisa e não deram?",
+  "f": "Cuidado com lições tiradas só de quem sobreviveu.",
+  "s": "Abraham Wald, estudo na Segunda Guerra",
+  "img": "vintage propeller airplane"
+ },
+ {
+  "id": "n14",
+  "c": "vie",
+  "t": "A falácia do planejamento",
+  "i": "Daniel Kahneman e Amos Tversky descreveram a falácia do planejamento: a gente subestima o tempo, o custo e os riscos das tarefas, mesmo quando já errou nisso antes.",
+  "p": "'Escrevo esse relatório em duas horas.' Duas horas se nada der errado, ninguém interromper e o arquivo abrir de primeira. Na prática leva quatro. Isso acontece toda vez, e mesmo assim a estimativa seguinte é igualmente otimista. Truque: lembre quanto tempo tarefas parecidas levaram de verdade e use isso, em vez do cenário ideal da cabeça.",
+  "f": "Estime pelo que já aconteceu, não pelo que você imagina.",
+  "s": "Kahneman e Tversky",
+  "img": "calendar planner desk pen"
+ },
+ {
+  "id": "n15",
+  "c": "vie",
+  "t": "Perder dói mais",
+  "i": "Na teoria da perspectiva, Kahneman e Tversky mostraram que a dor de perder algo pesa mais do que o prazer de ganhar o mesmo valor. Em muitos experimentos, perder pesa cerca de o dobro.",
+  "p": "Você ganha R$ 100 e fica contente. Perde R$ 100 e fica irritado por dias. Por isso a gente segura ação que só cai, mantém assinatura que não usa e recusa vantagem pequena para evitar risco pequeno. Ao decidir, tente olhar o saldo final em vez de cada perda isolada. E pergunte: se eu ainda não tivesse isso, eu pegaria hoje?",
+  "f": "A mente conta a perda em dobro. Faça a conta direito.",
+  "s": "Kahneman e Tversky, Teoria da Perspectiva",
+  "img": "wallet empty coins table"
+ },
+ {
+  "id": "n16",
+  "c": "rel",
+  "t": "Ouvir pra responder",
+  "i": "Stephen Covey escreveu que a maioria das pessoas não escuta com a intenção de compreender, e sim com a intenção de responder. Enquanto o outro fala, a gente prepara o contra-argumento.",
+  "p": "Ela conta que está sobrecarregada e ele já responde com a solução: 'é só priorizar'. Ela queria ser ouvida, não resolvida. Teste: da próxima vez, repita com suas palavras o que entendeu antes de opinar. 'Então você está cansada porque tudo caiu na sua mão, é isso?' Parece pouco. Muda o clima da conversa.",
+  "f": "Quem se sente ouvido costuma baixar a guarda antes de ouvir o conselho.",
+  "s": "Stephen Covey, Os 7 Hábitos das Pessoas Altamente Eficazes",
+  "img": "two coffee cups conversation table"
+ },
+ {
+  "id": "n17",
+  "c": "rel",
+  "t": "Os quatro sinais de alerta",
+  "i": "O pesquisador John Gottman estudou casais por décadas e descreveu quatro comportamentos que anunciam problemas: crítica, desprezo, defensividade e bloqueio, que é parar de responder.",
+  "p": "'Você nunca ajuda em casa' é crítica: ataca a pessoa, não o fato. A versão que funciona é a queixa: 'ontem a louça ficou toda comigo e eu fiquei cansada'. Revirar os olhos e ironizar é desprezo, o que mais pesa nos estudos dele. Dá para reconhecer o padrão em qualquer relação, não só em casal: amizade, família, trabalho.",
+  "f": "Reclame do fato, não da pessoa.",
+  "s": "John Gottman",
+  "img": "two chairs facing apart room"
+ },
+ {
+  "id": "n18",
+  "c": "exi",
+  "t": "A vertigem da liberdade",
+  "i": "Kierkegaard chamou a angústia de vertigem da liberdade. Quando você percebe que pode escolher quase qualquer coisa, a quantidade de caminhos assusta, e não só o risco de cada um.",
+  "p": "Quem está diante de uma mudança grande, como trocar de cidade, largar um emprego ou abrir um negócio, costuma sentir um frio na barriga que não é medo de algo específico. É a sensação de que a decisão é inteira sua e ninguém vai assumir por você. Kierkegaard via isso como sinal de que você é livre, e não de que algo está errado.",
+  "f": "O frio na barriga antes de uma grande escolha pode ser o preço da liberdade.",
+  "s": "Søren Kierkegaard, O conceito de angústia",
+  "img": "person standing cliff edge sunrise"
+ },
+ {
+  "id": "n19",
+  "c": "emo",
+  "t": "Suspiro fisiológico",
+  "i": "Um estudo de Stanford, publicado em 2023, comparou práticas de respiração e viu que o suspiro cíclico, com expirações longas, melhorou o humor e reduziu a respiração acelerada mais do que a meditação de atenção plena nesse estudo.",
+  "p": "A técnica: inspire pelo nariz, faça uma segunda inspiração curta para encher o pulmão de vez e solte o ar devagar pela boca, mais longo do que a entrada. Repita por alguns minutos. O estudo usou cinco minutos por dia. Não substitui tratamento para ansiedade, mas é uma ferramenta de graça para baixar o ritmo antes de uma conversa difícil ou de dormir.",
+  "f": "Quando a mente acelera, comece soltando o ar devagar.",
+  "s": "Balban e colegas, Cell Reports Medicine, 2023",
+  "img": "calm sky clouds"
+ },
+ {
+  "id": "n20",
+  "c": "emo",
+  "t": "Ruminação",
+  "i": "Ruminar é repassar o mesmo problema várias vezes sem chegar a nenhuma ação. A psicóloga Susan Nolen-Hoeksema mostrou que esse hábito mantém e piora o humor negativo, em vez de resolvê-lo.",
+  "p": "Parece que pensar muito é estar resolvendo. Mas há diferença entre refletir e ruminar. Refletir termina em algo: uma decisão, uma conversa, uma lição. Ruminar volta ao começo. Um jeito de cortar o ciclo é escrever o problema e, embaixo, só uma pergunta: 'qual é o próximo passo pequeno?'. Se não existe passo possível hoje, o pensamento ainda não tem utilidade.",
+  "f": "Pensar é útil quando termina em algo. Se só gira, é ruminação.",
+  "s": "Susan Nolen-Hoeksema",
+  "img": "spiral staircase from above"
+ },
+ {
+  "id": "n21",
+  "c": "emo",
+  "t": "Fale como falaria a um amigo",
+  "i": "Kristin Neff define autocompaixão como tratar a si mesmo com a gentileza que daria a alguém querido, lembrando que errar e sofrer fazem parte da experiência humana.",
+  "p": "Um amigo vai mal numa apresentação e você diria: 'todo mundo tem dia ruim, você vai bem na próxima'. Para si mesmo, vem 'sou um fracasso'. Os estudos de Neff sugerem que a autocompaixão não derruba a motivação; tende a aumentar a disposição de tentar de novo, porque falhar deixa de ser uma ameaça. Teste: troque a frase pela que diria ao amigo.",
+  "f": "Fale consigo como falaria com quem você ama.",
+  "s": "Kristin Neff",
+  "img": "warm sunlight window blanket"
+ },
+ {
+  "id": "n22",
+  "c": "hab",
+  "t": "A regra dos dois minutos",
+  "i": "James Clear sugere que todo hábito novo comece com uma versão que dure menos de dois minutos. O objetivo não é o resultado, é aparecer.",
+  "p": "'Ler mais' vira 'ler uma página'. 'Correr' vira 'calçar o tênis'. 'Estudar inglês' vira 'abrir o app e fazer uma frase'. Parece ridículo, mas começar é a parte mais difícil. Depois dos dois minutos, muitas vezes você continua. E se não continuar, manteve o hábito vivo, que é o que importa nas primeiras semanas.",
+  "f": "Faça tão pequeno que seja impossível dizer que não deu tempo.",
+  "s": "James Clear, Hábitos Atômicos",
+  "img": "open book on bed morning"
+ },
+ {
+  "id": "n23",
+  "c": "hab",
+  "t": "Pendure o hábito em outro",
+  "i": "O pesquisador BJ Fogg e, depois, James Clear popularizaram o empilhamento de hábitos: ligue o comportamento novo a algo que você já faz todo dia. A fórmula é 'depois de X, eu faço Y'.",
+  "p": "'Depois de escovar os dentes, eu leio uma página.' 'Depois de servir o café, eu escrevo uma frase no caderno.' O hábito antigo funciona como gatilho, então você não precisa lembrar nem depender de vontade. Escolha um gatilho que já aconteça todo dia no mesmo lugar e deixe o hábito novo pequeno, para ele caber.",
+  "f": "Em vez de criar tempo novo, use um hábito que já existe como ponto de apoio.",
+  "s": "BJ Fogg; James Clear",
+  "img": "morning coffee cup window"
+ },
+ {
+  "id": "n24",
+  "c": "ate",
+  "t": "Trabalho profundo",
+  "i": "Cal Newport chama de trabalho profundo a atividade feita com foco total, sem distração, que leva a mente ao limite. É rara e vale muito, justamente porque quase ninguém consegue.",
+  "p": "Duas horas sem notificação rendem mais do que seis horas picadas por mensagens. Um jeito de testar: escolha uma tarefa importante, ponha o celular em outro cômodo, defina um horário de início e de fim e só então abra a tarefa. No começo você vai querer fugir a cada cinco minutos. É o músculo sendo treinado.",
+  "f": "Foco não é talento. É o resultado de proteger o tempo.",
+  "s": "Cal Newport, Trabalho Focado",
+  "img": "desk lamp night focus laptop"
+ },
+ {
+  "id": "n25",
+  "c": "ate",
+  "t": "Atenção é generosidade",
+  "i": "A filósofa Simone Weil escreveu que a atenção é a forma mais rara e mais pura de generosidade. Dar atenção de verdade a alguém é dar o recurso mais escasso que você tem.",
+  "p": "Numa conversa com um amigo, deixar o celular virado para baixo diz mais do que qualquer elogio. Olhar nos olhos de quem fala, sem preparar a resposta. Ler com calma o que o outro escreveu antes de responder. Não custa dinheiro, e quase ninguém faz. Por isso, quando alguém faz, a gente lembra.",
+  "f": "Dar atenção é dar o que você tem de mais escasso.",
+  "s": "Simone Weil, carta a Joë Bousquet, 1942",
+  "img": "friends talking park bench"
+ },
+ {
+  "id": "n26",
+  "c": "ate",
+  "t": "O custo de trocar de tarefa",
+  "i": "A pesquisadora Gloria Mark, da Universidade da Califórnia em Irvine, estudou trabalhadores de escritório e viu que, depois de uma interrupção, levava em média mais de 20 minutos para retomar a tarefa original. Uma notificação custa mais do que parece.",
+  "p": "Você está escrevendo e chega uma mensagem. Responde 'rapidinho'. Dois minutos depois volta, mas a linha de raciocínio sumiu. Agora fica relendo o texto até reencontrar o fio. O tempo da mensagem foi curto, o da retomada foi longo. Silenciar notificações por blocos de uma hora é uma das mudanças mais baratas que existem.",
+  "f": "Cada interrupção cobra mais do que o tempo que ela dura.",
+  "s": "Gloria Mark, Universidade da Califórnia, Irvine",
+  "img": "phone notifications on desk"
+ }
+]

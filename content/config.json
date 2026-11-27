@@ -1,0 +1,35 @@
+{
+  "categories": {
+    "est": { "n": "Estoicismo", "h": 225 },
+    "sol": { "n": "Solitude", "h": 160 },
+    "psi": { "n": "Psicologia profunda", "h": 275 },
+    "tra": { "n": "Infância e trauma", "h": 350 },
+    "mod": { "n": "Modelos mentais", "h": 48 },
+    "vie": { "n": "Vieses da mente", "h": 25 },
+    "rel": { "n": "Relações", "h": 315 },
+    "exi": { "n": "Existencialismo", "h": 195 },
+    "emo": { "n": "Emoção e corpo", "h": 135 },
+    "hab": { "n": "Hábitos", "h": 75 },
+    "ate": { "n": "Atenção e foco", "h": 105 }
+  },
+  "youtubeQueriesPerDay": 6,
+  "youtubeQueries": [
+    "estoicismo",
+    "filosofia de vida",
+    "psicologia profunda",
+    "Carl Jung sombra",
+    "modelos mentais",
+    "cura de traumas de infância",
+    "solitude e autoconhecimento",
+    "Marco Aurélio Meditações",
+    "Sêneca cartas a Lucílio",
+    "Viktor Frankl sentido da vida",
+    "inteligência emocional",
+    "hábitos e disciplina",
+    "vieses cognitivos",
+    "Nietzsche filosofia",
+    "existencialismo Sartre Camus",
+    "atenção e foco profundo"
+  ],
+  "blockedVideos": []
+}
