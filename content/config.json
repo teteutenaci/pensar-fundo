@@ -12,6 +12,21 @@
     "hab": { "n": "Hábitos", "h": 75 },
     "ate": { "n": "Atenção e foco", "h": 105 }
   },
+  "photos": false,
+  "youtubeChannels": [],
+  "topicWords": [
+    "vida", "mente", "filosof", "estoic", "psico", "ansied", "trauma", "infanc", "crianca", "solid", "emoc", "habito",
+    "disciplin", "sentido", "feliz", "medo", "amor", "relacion", "pensa", "cerebro", "jung", "nietzsche", "seneca",
+    "marco aurelio", "epicteto", "frankl", "sartre", "camus", "freud", "proposito", "autoconhec", "reflex", "liberdade",
+    "sofrimento", "culpa", "raiva", "tristeza", "depress", "terapia", "comportamento", "inconsciente", "sombra", "foco",
+    "atencao", "procrastin", "dopamina", "superar", "resiliencia", "carater", "virtude", "sabedoria", "calma", "controle",
+    "escolha", "coragem", "morte", "tempo", "autoestima", "vicio", "cura", "silencio", "mindset", "consciencia", "ego",
+    "emocional", "pai", "mae", "familia", "perdao", "gratidao", "ciume", "rejeicao", "abandono", "limite", "maturidade"
+  ],
+  "blockWords": [
+    "bolsonaro", "lula", "politic", "eleic", "stf", "moraes", "ditadura", "comunis", "esquerda", "direita", "petis",
+    "governo", "trump", "guerra", "israel", "palestin", "futebol", "aposta", "bet ", "candidato", "partido", "golpe"
+  ],
   "youtubeQueriesPerDay": 6,
   "youtubeQueries": [
     "estoicismo",
